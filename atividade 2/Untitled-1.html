@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro - Curso de Programação</title>
+  <link rel="stylesheet" href="teste.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Calculadora de soma</h1>
+      <p>Preencha seus números para somar.</p>
+    </header>
+
+    <form class="form-cadastro">
+      <label for="num1">Número 1:</label>
+      <input type="number" id="num1" name="num1" required>
+
+      <label for="num2">Número 2:</label>
+      <input type="number" id="num2" name="num2" required>
+
+      <button type="button" onclick="épar()">Verificar se é par</button>
+      <p id= "resultadoTela"></p>
+    </form>
+  </div>
+  
+
+  <script>
+    function épar(){
+      let num1 = Number(document.getElementById("num1").value);
+      let num2 = Number(document.getElementById("num2").value);
+      let contador = num1;
+      while(contador<=num2){
+        if(contador % 2 == 0){
+        alert(contador);
+        }
+        contador ++;
+      }
+       document.getElementById("resultadoTela").innerText = `Resultado: ${resultado}`;
+    }
+  </script>
+</body>
+</html>

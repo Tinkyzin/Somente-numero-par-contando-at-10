@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro - Curso de Programação</title>
+  <link rel="stylesheet" href="teste.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Contador</h1>
+      <p>Contar de 1 até 10.</p>
+    </header>
+
+    <form class="form-cadastro">
+      <button type="button" onclick="contarate10()">Contar até 10</button>
+      <p id= "resultadoTela"></p>
+    </form>
+  </div>
+  
+
+  <script>
+    function contarate10(){
+      let resultado = "";
+      let contador = 1;
+      for(let contador = 1; contador <= 10; contador++){
+        resultado+= `${contador} -`;
+      }
+      document.getElementById("resultadoTela").innerHTML = `Resultado: ${resultado}`;
+      }
+
+  </script>
+</body>
+</html>
